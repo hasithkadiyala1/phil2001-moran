@@ -1,0 +1,5 @@
+# AI disclosure
+
+OpenAI ChatGPT/Codex was used to recover the supplied assignment context, inspect course-tool documentation, design and write the Python model and Streamlit interface, draft documentation, and construct and execute verification tests. The code is AI-assisted and independently implemented for this project; it is not copied from the course tools or EGTtools. NumPy supplies random numbers, SciPy supplies an independent linear-system check, and EGTtools supplies an additional fixation-probability comparison when installed.
+
+The implementation uses exponential payoff-to-fitness mapping, no self-interaction, no mutation, and birth followed by independent uniform replacement. These choices are explicit in the README. Executed checks and remaining limitations are recorded in VALIDATION.md. The student should review and understand the implementation before submission. No claim is made that the student manually authored every line or independently verified work not documented here.
