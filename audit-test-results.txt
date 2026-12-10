@@ -1,0 +1,60 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0 -- <workspace>/work/venv/bin/python
+cachedir: .pytest_cache
+rootdir: <workspace>/outputs/phil2001-moran
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 41 items
+
+tests/test_app.py::test_interface 2026-12-09 19:58:57.964 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+PASSED
+tests/test_app.py::test_single_run_and_population_boundaries 2026-12-09 19:58:59.728 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+PASSED
+tests/test_app.py::test_custom_payoffs_limits_and_session_isolation 2026-12-09 19:59:00.031 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-09 19:59:00.247 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+PASSED
+tests/test_egttools.py::test_specialist_fixation[0.0-matrix0] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.0-matrix1] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.0-matrix2] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.0-matrix3] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.1-matrix0] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.1-matrix1] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.1-matrix2] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.1-matrix3] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.2-matrix0] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.2-matrix1] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.2-matrix2] PASSED
+tests/test_egttools.py::test_specialist_fixation[0.2-matrix3] PASSED
+tests/test_model.py::test_neutral[2] PASSED
+tests/test_model.py::test_neutral[10] PASSED
+tests/test_model.py::test_neutral[20] PASSED
+tests/test_model.py::test_neutral[100] PASSED
+tests/test_model.py::test_constant_selection[0.5] PASSED
+tests/test_model.py::test_constant_selection[1.01] PASSED
+tests/test_model.py::test_constant_selection[1.5] PASSED
+tests/test_model.py::test_constant_selection[3.0] PASSED
+tests/test_model.py::test_independent_absorbing_chain[matrix0] PASSED
+tests/test_model.py::test_independent_absorbing_chain[matrix1] PASSED
+tests/test_model.py::test_independent_absorbing_chain[matrix2] PASSED
+tests/test_model.py::test_independent_absorbing_chain[matrix3] PASSED
+tests/test_model.py::test_independent_absorbing_chain[matrix4] PASSED
+tests/test_model.py::test_monte_carlo[matrix0-0-2026]  seed=2026, estimate=0.103000, exact=0.100000, SE=0.002121, Wilson95=(np.float64(0.0988633752094331), np.float64(0.10728910141911395)), unresolved=0
+PASSED
+tests/test_model.py::test_monte_carlo[matrix1-0.4-2027]  seed=2027, estimate=0.334750, exact=0.335831, SE=0.003340, Wilson95=(np.float64(0.3282421632945401), np.float64(0.34132130462200244)), unresolved=0
+PASSED
+tests/test_model.py::test_monte_carlo[matrix2-0.2-2028]  seed=2028, estimate=0.011850, exact=0.011859, SE=0.000765, Wilson95=(np.float64(0.010441261545848929), np.float64(0.013446223255726017)), unresolved=0
+PASSED
+tests/test_model.py::test_monte_carlo[matrix3-0.2-2029]  seed=2029, estimate=0.015850, exact=0.015555, SE=0.000875, Wilson95=(np.float64(0.014209719536812656), np.float64(0.017676228976313445)), unresolved=0
+PASSED
+tests/test_model.py::test_monte_carlo[matrix4-0.3-2030]  seed=2030, estimate=0.185550, exact=0.191020, SE=0.002780, Wilson95=(np.float64(0.18022295915374437), np.float64(0.1909978123219398)), unresolved=0
+PASSED
+tests/test_model.py::test_reproducibility_paths_and_boundaries PASSED
+tests/test_model.py::test_censoring_and_intervals PASSED
+tests/test_model.py::test_invalid[args0] PASSED
+tests/test_model.py::test_invalid[args1] PASSED
+tests/test_model.py::test_invalid[args2] PASSED
+tests/test_model.py::test_invalid[args3] PASSED
+tests/test_model.py::test_invalid[args4] PASSED
+tests/test_model.py::test_extreme_and_shift_invariance PASSED
+
+============================= 41 passed in 12.86s ==============================

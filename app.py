@@ -17,7 +17,11 @@ with st.sidebar:
     seed = st.number_input('Random seed', 0, 2**32-1, 42)
     runs = st.number_input('Independent runs', 1, 10000, 1000)
     max_steps = st.number_input('Maximum birth–death steps per run', 0, 100000, 10000, 1000)
-    keep = st.slider('Paths to graph', 1, min(20, int(runs)), min(5, int(runs)))
+    if runs == 1:
+        keep = 1
+        st.caption('One run selected: graphing its single path.')
+    else:
+        keep = st.slider('Paths to graph', 1, min(20, int(runs)), min(5, int(runs)))
     fraction = st.checkbox('Graph proportions', value=True)
 
 st.subheader('Payoffs to the row player')

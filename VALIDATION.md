@@ -1,4 +1,12 @@
-# Executed validation — December 7, 2026
+# Executed validation
+
+## Re-audit — December 9, 2026
+
+**41 tests passed in 12.86 seconds**, including all specialist cross-checks and 100,000 seeded Monte Carlo runs. The original 39 tests passed before changes; expanded testing found and fixed a Streamlit slider error when Independent runs = 1. Added regressions cover a single trajectory, absorbing boundary populations, custom negative payoffs, session isolation, and the workload limit. Full re-audit output: `audit-test-results.txt`.
+
+The source repository was published on December 7: https://github.com/hasithkadiyala1/phil2001-moran. A public interactive deployment is a separate step; its status must be verified independently.
+
+## Original build — December 7, 2026
 
 ## Mathematical checks
 
@@ -30,8 +38,8 @@ Streamlit's AppTest executed the app, ran the default experiment, switched throu
 
 A real Streamlit server was started on `127.0.0.1:8501`. Its health endpoint returned `ok`, and the root page returned successfully. This establishes server startup and scripted interface operation. It is not a claim of a manual visual or mobile-browser audit; the browser automation connection timed out.
 
-## Publication status and scope
+## Publication status at the original build and scope
 
-No repository was published and no public app was deployed. GitHub CLI was unavailable and browser access timed out before authentication could be verified. Upload instructions and all source files are supplied. No GitHub Actions run is claimed; the workflow is ready to run after upload.
+At the time of the original build report, no repository was published and no public app was deployed. The repository was subsequently published on December 7, as noted above. GitHub CLI was unavailable and browser access timed out before authentication could be verified. Upload instructions and all source files are supplied. No GitHub Actions run is claimed; the workflow is ready to run after upload.
 
 Only Project #4 was implemented. No course website or second project was built. Optional mutation, three strategies, and published spite experiments are outside this implementation. Extremely long-lived coexistence can produce unfinished runs, explicitly reported in the app.

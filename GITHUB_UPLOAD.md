@@ -1,6 +1,6 @@
 # Put phil2001-moran on GitHub
 
-The project is ready to upload. No GitHub publication or live deployment is claimed. GitHub CLI was unavailable in the build environment, and the browser connection timed out before sign-in could be verified.
+The project code is now published at https://github.com/hasithkadiyala1/phil2001-moran. The upload instructions below are retained for someone creating their own copy. The public interactive app requires separate hosting.
 
 ## Easiest option: GitHub Desktop
 
